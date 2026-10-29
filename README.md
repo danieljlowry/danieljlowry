@@ -77,6 +77,7 @@
 
 
 <!-- Technology List: Frontend, Backend, Database, Game Engines -->
+<!-- For future reference: icons are from https://skillicons.dev/ -->
 ## 🛠️ Technical Stack ⚙️
 
 **Frontend**
