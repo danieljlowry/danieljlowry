@@ -76,7 +76,7 @@
 </p>
 
 
-<!-- Technology List: Frontend, Backend, Database, Game Engines -->
+<!-- Technology List: Frontend, Backend, Database, Game Engines, Other -->
 <!-- For future reference: icons are from https://skillicons.dev/ -->
 ## 🛠️ Technical Stack ⚙️
 
@@ -119,6 +119,14 @@
 
 <p>
       <img src="assets/tech_icons/Godot-Dark.svg" alt="Godot" width="50"/>
+</p>
+
+<!-- Misc technologies that don't exactly fit into the other categories -->
+**Other**
+
+<p>
+    <img src="assets/tech_icons/OBS_Studio.svg" alt="OBS Studio" width="50"/>
+    <img src="assets/tech_icons/Affinity_.svg" alt="Affinity" width="50"/>
 </p>
 
 <!-- Footer -->
