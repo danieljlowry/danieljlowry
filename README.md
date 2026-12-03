@@ -12,9 +12,10 @@
 
 <p>
 
-- A Florida Gulf Coast University (FGCU) new graduate, who majored in Software Engineering. 
-- Foundational background in backend development using C/C++, Java, and Python. Additionally, I've worked with the Arduino Uno R3 microcontroller using C++ and Assembly.
-- Continuing to work and improve my full-stack related skills, with the eventual goal to become a software engineer. 
+- Florida Gulf Coast University (FGCU) recent graduate, who majored in Software Engineering. 
+- Foundational background in backend development via C/C++, Java, and Python. Additionally, I've worked with the Arduino Uno R3 microcontroller using C++ and Assembly.
+- Continuing to work and improve my full-stack related skills with HTML/CSS/JavaScript and React.
+- Eventual goal to become a software engineer. 
 - Thank you for stopping by! And please feel free to message me, I'd love to chat! Bye!
 
 </p>
@@ -32,9 +33,9 @@
 
 <p>
 
-- 2D video game platformer 
+- 2D video game platformer built with Godot
 - A mysterious shadowy figure is attempting to unravel the very threads of time itself
-- The time administration's (literally) holier-than-thou director sends the player character out to extinguish the threat and save time itself
+- The time administration's holier-than-thou director sends the player character out to extinguish the threat and save time itself
 - The player must travel across the past, present, and future, facing various enemies from each in order to preserve the steady flow of time 
 - Serves as both a personal project of mine as well as my introduction into game development, utilizing the Godot engine and the gdscript language
 
@@ -50,7 +51,7 @@
 
 <p>
 
-- Your standard issue portfolio website you'd see on other developer's profiles
+- Your standard-issue portfolio website you'd see on other developer's profiles
 - Includes a small intro and background about myself
 - Lists my academic career, acheivements, events, etc
 - As well as showcasing my class, personal, and event projects
@@ -76,6 +77,7 @@
 
 
 <!-- Technology List: Frontend, Backend, Database, Game Engines -->
+<!-- For future reference: icons are from https://skillicons.dev/ -->
 ## 🛠️ Technical Stack ⚙️
 
 **Frontend**
@@ -119,4 +121,5 @@
       <img src="assets/tech_icons/Godot-Dark.svg" alt="Godot" width="50"/>
 </p>
 
+<!-- Footer -->
 <h3  align="center"><img src="assets/bye.gif" alt="Waving Goodbye Gif" width="30"> Thanks again for stopping by & check out my repos, if you have the chance ⬇️ </h3>
