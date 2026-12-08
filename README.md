@@ -80,6 +80,8 @@
 <!-- For future reference: icons are from https://skillicons.dev/ -->
 ## 🛠️ Technical Stack ⚙️
 
+_Note: Each image links to their respective website for more information._
+
 **Frontend**
 
 <p>
@@ -118,15 +120,15 @@
 **Game Engines**
 
 <p>
-      <img src="assets/tech_icons/Godot-Dark.svg" alt="Godot" width="50"/>
+      <a href = "https://godotengine.org/"><img src="assets/tech_icons/Godot-Dark.svg" alt="Godot" width="50"/></a>
 </p>
 
 <!-- Misc technologies that don't exactly fit into the other categories -->
 **Other**
 
 <p>
-    <img src="assets/tech_icons/OBS_Studio.svg" alt="OBS Studio" width="50"/>
-    <img src="assets/tech_icons/Affinity_.svg" alt="Affinity" width="50"/>
+    <a href = "https://obsproject.com/"><img src="assets/tech_icons/OBS_Studio.svg" alt="OBS Studio" width="50"/></a>
+    <a href = "https://www.affinity.studio/"><img src="assets/tech_icons/Affinity_.svg" alt="Affinity" width="50"/></a>
 </p>
 
 <!-- Footer -->
