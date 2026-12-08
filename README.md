@@ -95,11 +95,11 @@ _Note: Each image links to their respective website for more information._
 **Backend & Databases**
 
  <p>
-      <img src="assets/tech_icons/Python-Dark.svg" alt="Python" width="50"/>
-      <img src="assets/tech_icons/Java-Dark.svg" alt="Java" width="50"/>
-      <img src="assets/tech_icons/C.svg" alt="C" width="50"/>
-      <img src="assets/tech_icons/CPP.svg" alt="C++" width="50"/>
-      <img src="assets/tech_icons/PostgreSQL-Dark.svg" alt="PostgreSQL" width="50"/>
+      <a href = "https://www.python.org/"><img src="assets/tech_icons/Python-Dark.svg" alt="Python" width="50"/></a>
+      <a href = "https://www.java.com/en/"><img src="assets/tech_icons/Java-Dark.svg" alt="Java" width="50"/></a>
+      <a href = "https://www.c-language.org/"><img src="assets/tech_icons/C.svg" alt="C" width="50"/></a>
+      <a href = "https://cplusplus.com/"><img src="assets/tech_icons/CPP.svg" alt="C++" width="50"/></a>
+      <a href = "https://www.postgresql.org/"><img src="assets/tech_icons/PostgreSQL-Dark.svg" alt="PostgreSQL" width="50"/></a>
 </p>
 
 **Developer Tools**
