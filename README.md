@@ -85,11 +85,11 @@ _Note: Each image links to their respective website for more information._
 **Frontend**
 
 <p>
-      <img src="assets/tech_icons/HTML.svg" alt="HTML5" width="50"/>
-      <img src="assets/tech_icons/CSS.svg" alt="CSS3" width="50"/>
-      <img src="assets/tech_icons/JavaScript.svg" alt="JavaScript" width="50"/>
-      <img src="assets/tech_icons/TypeScript.svg" alt="TypeScript" width="50"/>
-      <img src="assets/tech_icons/React-Dark.svg" alt="React" width="50"/>
+      <a href = "https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="assets/tech_icons/HTML.svg" alt="HTML5" width="50"/></a>
+      <a href = "https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/tech_icons/CSS.svg" alt="CSS3" width="50"/></a>
+      <a href = "https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/tech_icons/JavaScript.svg" alt="JavaScript" width="50"/></a>
+      <a href = "https://www.typescriptlang.org/"><img src="assets/tech_icons/TypeScript.svg" alt="TypeScript" width="50"/></a>
+      <a href = "https://react.dev/"><img src="assets/tech_icons/React-Dark.svg" alt="React" width="50"/></a>
 </p>
 
 **Backend & Databases**
