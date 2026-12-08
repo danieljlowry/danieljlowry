@@ -105,16 +105,16 @@ _Note: Each image links to their respective website for more information._
 **Developer Tools**
 
 <p>
-      <img src="assets/tech_icons/Git.svg" alt="Git" width="50"/>
-      <img src="assets/tech_icons/Github-Dark.svg" alt="GitHub" width="50"/>
-      <img src="assets/tech_icons/Selenium.svg" alt="Selenium" width="50"/>
-      <img src="assets/tech_icons/Arduino.svg" alt="Arduino" width="50"/>
-      <img src="assets/tech_icons/Figma-Dark.svg" alt="Figma" width="50"/>
-      <img src="assets/tech_icons/VSCode-Dark.svg" alt="VSCode" width="50"/>
-      <img src="assets/tech_icons/CLion-Dark.svg" alt="CLion" width="50"/>
-      <img src="assets/tech_icons/PyCharm-Dark.svg" alt="Pycharm" width="50"/>
-      <img src="assets/tech_icons/Idea-Dark.svg" alt="IntelliJ IDEA" width="50"/>
-      <img src="assets/tech_icons/Postman.svg" alt="Postman" width="50"/>
+      <a href = "https://git-scm.com/"><img src="assets/tech_icons/Git.svg" alt="Git" width="50"/></a>
+      <a href = "https://github.com/"><img src="assets/tech_icons/Github-Dark.svg" alt="GitHub" width="50"/></a> <!-- Isn't the user already on this one, why would they need a link to it? :0 -->
+      <a href = "https://www.selenium.dev/"><img src="assets/tech_icons/Selenium.svg" alt="Selenium" width="50"/></a>
+      <a href = "https://www.arduino.cc/"><img src="assets/tech_icons/Arduino.svg" alt="Arduino" width="50"/></a>
+      <a href = "https://www.figma.com/"><img src="assets/tech_icons/Figma-Dark.svg" alt="Figma" width="50"/></a>
+      <a href = "https://code.visualstudio.com/"><img src="assets/tech_icons/VSCode-Dark.svg" alt="VSCode" width="50"/></a>
+      <a href = "https://www.jetbrains.com/clion/"><img src="assets/tech_icons/CLion-Dark.svg" alt="CLion" width="50"/></a>
+      <a href = "https://www.jetbrains.com/pycharm/"><img src="assets/tech_icons/PyCharm-Dark.svg" alt="Pycharm" width="50"/></a>
+      <a href = "https://www.jetbrains.com/idea/"><img src="assets/tech_icons/Idea-Dark.svg" alt="IntelliJ IDEA" width="50"/></a>
+      <a href = "https://www.postman.com/"><img src="assets/tech_icons/Postman.svg" alt="Postman" width="50"/></a>
 </p>
 
 **Game Engines**
