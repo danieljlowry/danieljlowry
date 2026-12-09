@@ -111,6 +111,7 @@ _Note: Each image links to their respective website for more information._
       <a href = "https://www.arduino.cc/"><img src="assets/tech_icons/Arduino.svg" alt="Arduino" width="50"/></a>
       <a href = "https://www.figma.com/"><img src="assets/tech_icons/Figma-Dark.svg" alt="Figma" width="50"/></a>
       <a href = "https://code.visualstudio.com/"><img src="assets/tech_icons/VSCode-Dark.svg" alt="VSCode" width="50"/></a>
+      <a href = "https://cursor.com/"><img src="assets/tech_icons/Cursor.svg" alt="Cursor/Grok Code" width="50"/></a>
       <a href = "https://www.jetbrains.com/clion/"><img src="assets/tech_icons/CLion-Dark.svg" alt="CLion" width="50"/></a>
       <a href = "https://www.jetbrains.com/pycharm/"><img src="assets/tech_icons/PyCharm-Dark.svg" alt="Pycharm" width="50"/></a>
       <a href = "https://www.jetbrains.com/idea/"><img src="assets/tech_icons/Idea-Dark.svg" alt="IntelliJ IDEA" width="50"/></a>
