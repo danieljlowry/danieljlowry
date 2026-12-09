@@ -118,7 +118,7 @@ _Note: Each image links to their respective website for more information._
       <a href = "https://www.postman.com/"><img src="assets/tech_icons/Postman.svg" alt="Postman" width="50"/></a>
 </p>
 
-**Game Engines**
+**Game Development**
 
 <p>
       <a href = "https://godotengine.org/"><img src="assets/tech_icons/Godot-Dark.svg" alt="Godot" width="50"/></a>
